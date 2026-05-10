@@ -1,0 +1,34 @@
+{
+  "patients": [
+    {
+      "id": "1725000001",
+      "name": "Carlos Andrade",
+      "policy_number": "POL-9988-A",
+      "policy_status": "active",
+      "plan_type": "Premium Plus",
+      "coverage_limit": 50000,
+      "pre_existing_conditions": ["Diabetes Type 2", "Hypertension"],
+      "last_payment_date": "2026-04-15"
+    },
+    {
+      "id": "1725000002",
+      "name": "Maria Belen Paredes",
+      "policy_number": "POL-1122-B",
+      "policy_status": "inactive",
+      "plan_type": "Standard",
+      "coverage_limit": 15000,
+      "pre_existing_conditions": [],
+      "last_payment_date": "2025-12-10"
+    },
+    {
+      "id": "1725000003",
+      "name": "Juan Sebastian Ortiz",
+      "policy_number": "POL-4455-C",
+      "policy_status": "active",
+      "plan_type": "Corporate Elite",
+      "coverage_limit": 100000,
+      "pre_existing_conditions": ["Asthma"],
+      "last_payment_date": "2026-05-01"
+    }
+  ]
+}
